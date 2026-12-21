@@ -9,13 +9,7 @@ Official companion resources for *Power BI for Business Intelligence and Data An
 
 ## Deployment status
 
-This GitHub repository is being populated with the learning portal source. **Do not connect it to a public Netlify build until the ZIP resources in `downloads/` have been added.** HTML download links will not function without those binary files.
-
-## Restore the companion ZIP files
-
-The author has the original `Jomovate_Learning_Hub_Complete_Deploy_Package.zip` archive. Extract `Jomovate_Learning_Hub_FINAL_SITE/downloads/` and add **all nine original ZIP files, unchanged**, under `downloads/` here. GitHub's web upload or GitHub Desktop can upload these files.
-
-The exact original resource names, lengths and SHA-256 values are documented in `DOWNLOAD_INTEGRITY.md`; verify them after uploading.
+All nine companion ZIP files are in `downloads/` and pass `node scripts/verify-downloads.mjs` (sizes and SHA-256 match `resources.json`). Each file must stay a separate ZIP at `downloads/<filename>.zip`; do not upload them wrapped inside another archive, or every download link on the site returns 404.
 
 ## Netlify
 

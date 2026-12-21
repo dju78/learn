@@ -11,12 +11,12 @@
 
 ## Required before linking Netlify or launching the domain
 
-- [ ] **Upload all nine original ZIP files to `downloads/` in this repository.**
-- [ ] Run `node scripts/verify-downloads.mjs` on a local clone and get all PASS results.
+- [x] **Upload all nine original ZIP files to `downloads/` in this repository.**
+- [x] Run `node scripts/verify-downloads.mjs` on a local clone and get all PASS results.
 - [ ] Review and compare the GitHub website against the supplied complete offline deployment package.
 - [ ] Create a **new** Netlify site connected to this repo; leave `jomovate.com` unchanged.
 - [ ] Verify production HTTPS and every ZIP download.
 - [ ] Complete manuscript-to-Brightway answer reconciliation.
 - [ ] Confirm final publisher wording, ISBN, book URL and QR code before printing.
 
-**Important:** This repository's website pages are not a complete deployable site until the binary ZIP downloads are committed.
+**Note:** The nine ZIP downloads are committed individually in `downloads/` and verified.
