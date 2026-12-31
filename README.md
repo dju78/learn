@@ -1,11 +1,15 @@
 # Jomovate Learning Hub
 
-Official companion resources for *Power BI for Business Intelligence and Data Analytics* by Daramola Joseph Omoyele.
+Publications catalogue and official companion resources for *Power BI for Business Intelligence and Data Analytics* by Daramola Joseph Omoyele.
 
-- Planned learning subdomain: **https://learn.jomovate.com/**
+- Publications and learning hub: **https://learn.jomovate.com/**
 - Book resources: **https://learn.jomovate.com/power-bi-book/**
 - Hosting: **Netlify**, as a **separate site** from `jomovate.com`.
 - Source: the prepared Jomovate Learning Hub deployment package.
+
+## Publications catalogue
+
+The homepage lists the seven published books and all known Amazon UK editions from the maintained Jomovate catalogue. Detailed book pages stay on `jomovate.com/books/`; this homepage is a curated reading and resource entry point. Keep publication links and cover files in sync with that catalogue. The existing `/power-bi-book/` URL and downloads remain unchanged.
 
 ## Deployment status
 
